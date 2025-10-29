@@ -55,3 +55,11 @@ dump.rdb
 /blob-report/
 /playwright/.cache/
 /playwright/.auth
+
+.env
+.env.local
+.env.*.local
+node_modules/
+.next/
+out/
+.vscode/
